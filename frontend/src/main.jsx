@@ -11,13 +11,11 @@ import App from './App';
 import { DEFAULT_SITE_URL } from './content/site';
 import './styles/app.css';
 
-const origin = typeof window !== 'undefined' ? window.location.origin : DEFAULT_SITE_URL;
-
 hydrateRoot(
   document.getElementById('root'),
   <StrictMode>
     <BrowserRouter>
-      <App origin={origin} />
+      <App origin={DEFAULT_SITE_URL} />
     </BrowserRouter>
   </StrictMode>,
 );
