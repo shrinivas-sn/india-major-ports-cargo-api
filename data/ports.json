@@ -1,0 +1,226 @@
+[
+  {
+    "slug": "paradip",
+    "name": "Paradip Port Authority",
+    "short_name": "Paradip",
+    "state": "Odisha",
+    "coast": "east",
+    "aliases": [
+      "paradip",
+      "ppa",
+      "paradeep"
+    ],
+    "resource_id": "159da668-d249-4d56-8801-db305461d065",
+    "first_year": "1966-67",
+    "last_year": "2024-25",
+    "years_count": 59,
+    "latest_total_traffic": 150408,
+    "updated_date": "2026-09-14T11:44:45Z"
+  },
+  {
+    "slug": "deendayal",
+    "name": "Deendayal Port Authority",
+    "short_name": "Deendayal (Kandla)",
+    "state": "Gujarat",
+    "coast": "west",
+    "aliases": [
+      "deendayal",
+      "kandla",
+      "dpa"
+    ],
+    "resource_id": "46a911f7-e512-4c5e-940a-995fcfbe8db7",
+    "first_year": "1954-55",
+    "last_year": "2024-25",
+    "years_count": 71,
+    "latest_total_traffic": 150157,
+    "updated_date": "2026-09-14T11:44:45Z"
+  },
+  {
+    "slug": "mumbai",
+    "name": "Mumbai Port Authority",
+    "short_name": "Mumbai",
+    "state": "Maharashtra",
+    "coast": "west",
+    "aliases": [
+      "mumbai",
+      "mbpa",
+      "bombay"
+    ],
+    "resource_id": "fcfea7a9-346d-41b8-ba74-71cac5239573",
+    "first_year": "1950-51",
+    "last_year": "2024-25",
+    "years_count": 75,
+    "latest_total_traffic": 68625,
+    "updated_date": "2026-09-14T11:44:44Z"
+  },
+  {
+    "slug": "kolkata",
+    "name": "Syama Prasad Mookerjee Port, Kolkata",
+    "short_name": "Kolkata / Haldia",
+    "state": "West Bengal",
+    "coast": "east",
+    "aliases": [
+      "kolkata",
+      "haldia",
+      "smp",
+      "smpk",
+      "kopt",
+      "calcutta"
+    ],
+    "resource_id": "579af560-302e-4080-8cc3-83363a30c5cb",
+    "first_year": "1950-51",
+    "last_year": "2024-25",
+    "years_count": 75,
+    "latest_total_traffic": 63950,
+    "updated_date": "2026-09-14T11:44:44Z"
+  },
+  {
+    "slug": "kamarajar",
+    "name": "Kamarajar Port Limited",
+    "short_name": "Kamarajar (Ennore)",
+    "state": "Tamil Nadu",
+    "coast": "east",
+    "aliases": [
+      "kamarajar",
+      "ennore",
+      "kpl"
+    ],
+    "resource_id": "d88ad7ef-1d87-47d1-a3eb-881dc9249588",
+    "first_year": "2001-02",
+    "last_year": "2024-25",
+    "years_count": 24,
+    "latest_total_traffic": 48407,
+    "updated_date": "2026-09-14T11:44:44Z"
+  },
+  {
+    "slug": "new-mangalore",
+    "name": "New Mangalore Port Authority",
+    "short_name": "New Mangalore",
+    "state": "Karnataka",
+    "coast": "west",
+    "aliases": [
+      "new-mangalore",
+      "nmpt",
+      "nmpa",
+      "mangalore",
+      "mangaluru"
+    ],
+    "resource_id": "3cde187a-0747-43e0-892d-4a454aa12ccf",
+    "first_year": "1974-75",
+    "last_year": "2024-25",
+    "years_count": 51,
+    "latest_total_traffic": 46014,
+    "updated_date": "2026-09-14T11:44:47Z"
+  },
+  {
+    "slug": "voc",
+    "name": "V.O. Chidambaranar Port Authority",
+    "short_name": "V.O.C (Tuticorin)",
+    "state": "Tamil Nadu",
+    "coast": "east",
+    "aliases": [
+      "voc",
+      "tuticorin",
+      "vocpa",
+      "thoothukudi"
+    ],
+    "resource_id": "c2e68574-62c1-45d2-ab57-b84f3b7eadc8",
+    "first_year": "1974-75",
+    "last_year": "2024-25",
+    "years_count": 51,
+    "latest_total_traffic": 41724,
+    "updated_date": "2026-09-14T11:44:46Z"
+  },
+  {
+    "slug": "cochin",
+    "name": "Cochin Port Authority",
+    "short_name": "Cochin (Kochi)",
+    "state": "Kerala",
+    "coast": "west",
+    "aliases": [
+      "cochin",
+      "kochi",
+      "cpa"
+    ],
+    "resource_id": "49c2b13b-2337-4edf-bb50-456636ce7e22",
+    "first_year": "1950-51",
+    "last_year": "2024-25",
+    "years_count": 75,
+    "latest_total_traffic": 37746,
+    "updated_date": "2026-09-14T11:44:47Z"
+  },
+  {
+    "slug": "mormugao",
+    "name": "Mormugao Port Authority",
+    "short_name": "Mormugao",
+    "state": "Goa",
+    "coast": "west",
+    "aliases": [
+      "mormugao",
+      "mpa",
+      "goa"
+    ],
+    "resource_id": "b6680f97-06fe-4424-98a3-b238b8fc2f22",
+    "first_year": "1950-51",
+    "last_year": "2024-25",
+    "years_count": 75,
+    "latest_total_traffic": 18126,
+    "updated_date": "2026-09-14T11:44:46Z"
+  },
+  {
+    "slug": "chennai",
+    "name": "Chennai Port Authority",
+    "short_name": "Chennai",
+    "state": "Tamil Nadu",
+    "coast": "east",
+    "aliases": [
+      "chennai",
+      "chpa",
+      "madras"
+    ],
+    "resource_id": "6b6c812b-4244-4ab1-8499-88039e9e3b71",
+    "first_year": "1950-51",
+    "last_year": "2020-21",
+    "years_count": 71,
+    "latest_total_traffic": 43553,
+    "updated_date": "2026-09-14T11:44:52Z"
+  },
+  {
+    "slug": "visakhapatnam",
+    "name": "Visakhapatnam Port Authority",
+    "short_name": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coast": "east",
+    "aliases": [
+      "visakhapatnam",
+      "vishakhapatnam",
+      "vizag",
+      "vpa"
+    ],
+    "resource_id": "e201604d-79fa-435e-9260-e2c8374db535",
+    "first_year": "1950-51",
+    "last_year": "2020-21",
+    "years_count": 71,
+    "latest_total_traffic": 69843,
+    "updated_date": "2026-09-14T11:44:52Z"
+  },
+  {
+    "slug": "jnpa",
+    "name": "Jawaharlal Nehru Port Authority",
+    "short_name": "JNPA (Nhava Sheva)",
+    "state": "Maharashtra",
+    "coast": "west",
+    "aliases": [
+      "jnpa",
+      "jnpt",
+      "nhava-sheva",
+      "jawaharlal-nehru"
+    ],
+    "resource_id": "b3d31129-f0db-4eea-8d55-e31efda27514",
+    "first_year": "1989-90",
+    "last_year": "2019-20",
+    "years_count": 31,
+    "latest_total_traffic": 68449,
+    "updated_date": "2026-09-14T11:44:51Z"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "manifest_version": 1,
+  "slug": "india-major-ports-cargo",
+  "name": "India Major Ports Cargo API",
+  "one_liner": "Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official MoPSW tables.",
+  "category": "Transportation",
+  "repo": "https://github.com/shrinivas-sn/india-major-ports-cargo-api",
+  "source": {
+    "name": "Ministry of Ports, Shipping and Waterways (MoPSW) via data.gov.in",
+    "url": "https://shipmin.gov.in/en/footer/copyrightpolicy",
+    "license": "Government Open Data License - India (GODL), https://www.data.gov.in/Godl; MoPSW Copyright Policy permits free reproduction with attribution."
+  },
+  "not_provided": [
+    "Monthly or live vessel/AIS tracking data",
+    "Commodity-wise tables (listed MoPSW commodity resources return Meta not found on api.data.gov.in)",
+    "FY 2021-22 to 2024-25 cargo traffic for Chennai, Visakhapatnam and JNPA (not yet updated in data.gov.in)",
+    "Turnaround time or pre-berthing detention after 2019-20 (not yet updated in data.gov.in)",
+    "Non-major (minor/state) port statistics"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": "https://india-major-ports-cargo-api.vercel.app",
+    "api_base_url": "https://india-major-ports-cargo-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/about", "base": "portal", "kind": "page" },
+    { "path": "/v1/ports", "base": "api", "kind": "api" },
+    { "path": "/v1/traffic?port=paradip&from=2020&to=2025", "base": "api", "kind": "api" },
+    { "path": "/v1/traffic/latest", "base": "api", "kind": "api" },
+    { "path": "/v1/ranking?year=2024-25", "base": "api", "kind": "api" },
+    { "path": "/v1/turnaround?port=paradip", "base": "api", "kind": "api" },
+    { "path": "/v1/pre-berthing?port=deendayal", "base": "api", "kind": "api" },
+    { "path": "/v1/employment?port=mumbai", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
+  "submission": {
+    "terms": ["India ports", "cargo traffic", "MoPSW", "shipping", "maritime"],
+    "targets": []
+  }
+}

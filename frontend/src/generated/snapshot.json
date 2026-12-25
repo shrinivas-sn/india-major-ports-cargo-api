@@ -1,0 +1,587 @@
+{
+  "meta": {
+    "name": "India Major Ports Cargo API",
+    "attribution": "Ministry of Ports, Shipping and Waterways (MoPSW), Government of India, via Open Government Data Platform (data.gov.in)",
+    "source": "Ministry of Ports, Shipping and Waterways (MoPSW) via data.gov.in",
+    "source_url": "https://shipmin.gov.in/en/footer/copyrightpolicy",
+    "license": "Government Open Data License - India (GODL), https://www.data.gov.in/Godl",
+    "unit": "thousand metric tonnes ('000 MT)",
+    "latest_fetched_at": "2026-12-25T17:16:55.858Z",
+    "counts": {
+      "ports": 12,
+      "traffic_rows": 729,
+      "turnaround_rows": 224,
+      "pre_berthing_rows": 224,
+      "employment_rows": 239
+    },
+    "availability": {
+      "traffic_first_year": "1950-51",
+      "traffic_last_year": "2024-25",
+      "ports_through_latest": [
+        "paradip",
+        "deendayal",
+        "mumbai",
+        "kolkata",
+        "kamarajar",
+        "new-mangalore",
+        "voc",
+        "cochin",
+        "mormugao"
+      ],
+      "ports_lagging": [
+        {
+          "slug": "chennai",
+          "last_year": "2020-21"
+        },
+        {
+          "slug": "visakhapatnam",
+          "last_year": "2020-21"
+        },
+        {
+          "slug": "jnpa",
+          "last_year": "2019-20"
+        }
+      ],
+      "turnaround": "2004-05 to 2019-20",
+      "pre_berthing": "2004-05 to 2019-20",
+      "employment": "2001 to 2020"
+    },
+    "resources": {
+      "ports": [
+        {
+          "slug": "paradip",
+          "resource_id": "159da668-d249-4d56-8801-db305461d065",
+          "updated_date": "2026-09-14T11:44:45Z",
+          "last_year": "2024-25"
+        },
+        {
+          "slug": "deendayal",
+          "resource_id": "46a911f7-e512-4c5e-940a-995fcfbe8db7",
+          "updated_date": "2026-09-14T11:44:45Z",
+          "last_year": "2024-25"
+        },
+        {
+          "slug": "mumbai",
+          "resource_id": "fcfea7a9-346d-41b8-ba74-71cac5239573",
+          "updated_date": "2026-09-14T11:44:44Z",
+          "last_year": "2024-25"
+        },
+        {
+          "slug": "kolkata",
+          "resource_id": "579af560-302e-4080-8cc3-83363a30c5cb",
+          "updated_date": "2026-09-14T11:44:44Z",
+          "last_year": "2024-25"
+        },
+        {
+          "slug": "kamarajar",
+          "resource_id": "d88ad7ef-1d87-47d1-a3eb-881dc9249588",
+          "updated_date": "2026-09-14T11:44:44Z",
+          "last_year": "2024-25"
+        },
+        {
+          "slug": "new-mangalore",
+          "resource_id": "3cde187a-0747-43e0-892d-4a454aa12ccf",
+          "updated_date": "2026-09-14T11:44:47Z",
+          "last_year": "2024-25"
+        },
+        {
+          "slug": "voc",
+          "resource_id": "c2e68574-62c1-45d2-ab57-b84f3b7eadc8",
+          "updated_date": "2026-09-14T11:44:46Z",
+          "last_year": "2024-25"
+        },
+        {
+          "slug": "cochin",
+          "resource_id": "49c2b13b-2337-4edf-bb50-456636ce7e22",
+          "updated_date": "2026-09-14T11:44:47Z",
+          "last_year": "2024-25"
+        },
+        {
+          "slug": "mormugao",
+          "resource_id": "b6680f97-06fe-4424-98a3-b238b8fc2f22",
+          "updated_date": "2026-09-14T11:44:46Z",
+          "last_year": "2024-25"
+        },
+        {
+          "slug": "chennai",
+          "resource_id": "6b6c812b-4244-4ab1-8499-88039e9e3b71",
+          "updated_date": "2026-09-14T11:44:52Z",
+          "last_year": "2020-21"
+        },
+        {
+          "slug": "visakhapatnam",
+          "resource_id": "e201604d-79fa-435e-9260-e2c8374db535",
+          "updated_date": "2026-09-14T11:44:52Z",
+          "last_year": "2020-21"
+        },
+        {
+          "slug": "jnpa",
+          "resource_id": "b3d31129-f0db-4eea-8d55-e31efda27514",
+          "updated_date": "2026-09-14T11:44:51Z",
+          "last_year": "2019-20"
+        }
+      ],
+      "turnaround": {
+        "resource_id": "70d791ae-7f05-46a4-a374-7b8b28482b39",
+        "updated_date": "2021-10-12T15:27:36Z"
+      },
+      "pre_berthing": {
+        "resource_id": "33c64530-063f-4237-8d89-4a49d927255f",
+        "updated_date": "2021-08-09T11:49:30Z"
+      },
+      "employment": {
+        "resource_id": "814c87be-cd96-44be-a003-ead01d4ff00a",
+        "updated_date": "2021-09-03T10:34:51Z"
+      }
+    },
+    "reconciliation_warnings": [
+      "cochin 2007-08: overseas+coastal differs from total by 55"
+    ],
+    "caveats": [
+      "Quantities are in thousand metric tonnes ('000 MT); divide by 1,000 for million metric tonnes (MMT).",
+      "Chennai and Visakhapatnam data.gov.in tables currently stop at 2020-21; JNPA stops at 2019-20.",
+      "Turnaround time and pre-berthing detention tables stop at 2019-20; employment stops at 2020.",
+      "Minor ±1 to ±10 rounding differences can appear between reported overseas+coastal totals and total_traffic in official tables."
+    ]
+  },
+  "ports": [
+    {
+      "slug": "paradip",
+      "name": "Paradip Port Authority",
+      "short_name": "Paradip",
+      "state": "Odisha",
+      "coast": "east",
+      "aliases": [
+        "paradip",
+        "ppa",
+        "paradeep"
+      ],
+      "resource_id": "159da668-d249-4d56-8801-db305461d065",
+      "first_year": "1966-67",
+      "last_year": "2024-25",
+      "years_count": 59,
+      "latest_total_traffic": 150408,
+      "updated_date": "2026-09-14T11:44:45Z"
+    },
+    {
+      "slug": "deendayal",
+      "name": "Deendayal Port Authority",
+      "short_name": "Deendayal (Kandla)",
+      "state": "Gujarat",
+      "coast": "west",
+      "aliases": [
+        "deendayal",
+        "kandla",
+        "dpa"
+      ],
+      "resource_id": "46a911f7-e512-4c5e-940a-995fcfbe8db7",
+      "first_year": "1954-55",
+      "last_year": "2024-25",
+      "years_count": 71,
+      "latest_total_traffic": 150157,
+      "updated_date": "2026-09-14T11:44:45Z"
+    },
+    {
+      "slug": "mumbai",
+      "name": "Mumbai Port Authority",
+      "short_name": "Mumbai",
+      "state": "Maharashtra",
+      "coast": "west",
+      "aliases": [
+        "mumbai",
+        "mbpa",
+        "bombay"
+      ],
+      "resource_id": "fcfea7a9-346d-41b8-ba74-71cac5239573",
+      "first_year": "1950-51",
+      "last_year": "2024-25",
+      "years_count": 75,
+      "latest_total_traffic": 68625,
+      "updated_date": "2026-09-14T11:44:44Z"
+    },
+    {
+      "slug": "kolkata",
+      "name": "Syama Prasad Mookerjee Port, Kolkata",
+      "short_name": "Kolkata / Haldia",
+      "state": "West Bengal",
+      "coast": "east",
+      "aliases": [
+        "kolkata",
+        "haldia",
+        "smp",
+        "smpk",
+        "kopt",
+        "calcutta"
+      ],
+      "resource_id": "579af560-302e-4080-8cc3-83363a30c5cb",
+      "first_year": "1950-51",
+      "last_year": "2024-25",
+      "years_count": 75,
+      "latest_total_traffic": 63950,
+      "updated_date": "2026-09-14T11:44:44Z"
+    },
+    {
+      "slug": "kamarajar",
+      "name": "Kamarajar Port Limited",
+      "short_name": "Kamarajar (Ennore)",
+      "state": "Tamil Nadu",
+      "coast": "east",
+      "aliases": [
+        "kamarajar",
+        "ennore",
+        "kpl"
+      ],
+      "resource_id": "d88ad7ef-1d87-47d1-a3eb-881dc9249588",
+      "first_year": "2001-02",
+      "last_year": "2024-25",
+      "years_count": 24,
+      "latest_total_traffic": 48407,
+      "updated_date": "2026-09-14T11:44:44Z"
+    },
+    {
+      "slug": "new-mangalore",
+      "name": "New Mangalore Port Authority",
+      "short_name": "New Mangalore",
+      "state": "Karnataka",
+      "coast": "west",
+      "aliases": [
+        "new-mangalore",
+        "nmpt",
+        "nmpa",
+        "mangalore",
+        "mangaluru"
+      ],
+      "resource_id": "3cde187a-0747-43e0-892d-4a454aa12ccf",
+      "first_year": "1974-75",
+      "last_year": "2024-25",
+      "years_count": 51,
+      "latest_total_traffic": 46014,
+      "updated_date": "2026-09-14T11:44:47Z"
+    },
+    {
+      "slug": "voc",
+      "name": "V.O. Chidambaranar Port Authority",
+      "short_name": "V.O.C (Tuticorin)",
+      "state": "Tamil Nadu",
+      "coast": "east",
+      "aliases": [
+        "voc",
+        "tuticorin",
+        "vocpa",
+        "thoothukudi"
+      ],
+      "resource_id": "c2e68574-62c1-45d2-ab57-b84f3b7eadc8",
+      "first_year": "1974-75",
+      "last_year": "2024-25",
+      "years_count": 51,
+      "latest_total_traffic": 41724,
+      "updated_date": "2026-09-14T11:44:46Z"
+    },
+    {
+      "slug": "cochin",
+      "name": "Cochin Port Authority",
+      "short_name": "Cochin (Kochi)",
+      "state": "Kerala",
+      "coast": "west",
+      "aliases": [
+        "cochin",
+        "kochi",
+        "cpa"
+      ],
+      "resource_id": "49c2b13b-2337-4edf-bb50-456636ce7e22",
+      "first_year": "1950-51",
+      "last_year": "2024-25",
+      "years_count": 75,
+      "latest_total_traffic": 37746,
+      "updated_date": "2026-09-14T11:44:47Z"
+    },
+    {
+      "slug": "mormugao",
+      "name": "Mormugao Port Authority",
+      "short_name": "Mormugao",
+      "state": "Goa",
+      "coast": "west",
+      "aliases": [
+        "mormugao",
+        "mpa",
+        "goa"
+      ],
+      "resource_id": "b6680f97-06fe-4424-98a3-b238b8fc2f22",
+      "first_year": "1950-51",
+      "last_year": "2024-25",
+      "years_count": 75,
+      "latest_total_traffic": 18126,
+      "updated_date": "2026-09-14T11:44:46Z"
+    },
+    {
+      "slug": "chennai",
+      "name": "Chennai Port Authority",
+      "short_name": "Chennai",
+      "state": "Tamil Nadu",
+      "coast": "east",
+      "aliases": [
+        "chennai",
+        "chpa",
+        "madras"
+      ],
+      "resource_id": "6b6c812b-4244-4ab1-8499-88039e9e3b71",
+      "first_year": "1950-51",
+      "last_year": "2020-21",
+      "years_count": 71,
+      "latest_total_traffic": 43553,
+      "updated_date": "2026-09-14T11:44:52Z"
+    },
+    {
+      "slug": "visakhapatnam",
+      "name": "Visakhapatnam Port Authority",
+      "short_name": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "coast": "east",
+      "aliases": [
+        "visakhapatnam",
+        "vishakhapatnam",
+        "vizag",
+        "vpa"
+      ],
+      "resource_id": "e201604d-79fa-435e-9260-e2c8374db535",
+      "first_year": "1950-51",
+      "last_year": "2020-21",
+      "years_count": 71,
+      "latest_total_traffic": 69843,
+      "updated_date": "2026-09-14T11:44:52Z"
+    },
+    {
+      "slug": "jnpa",
+      "name": "Jawaharlal Nehru Port Authority",
+      "short_name": "JNPA (Nhava Sheva)",
+      "state": "Maharashtra",
+      "coast": "west",
+      "aliases": [
+        "jnpa",
+        "jnpt",
+        "nhava-sheva",
+        "jawaharlal-nehru"
+      ],
+      "resource_id": "b3d31129-f0db-4eea-8d55-e31efda27514",
+      "first_year": "1989-90",
+      "last_year": "2019-20",
+      "years_count": 31,
+      "latest_total_traffic": 68449,
+      "updated_date": "2026-09-14T11:44:51Z"
+    }
+  ],
+  "latest2024": [
+    {
+      "port": "paradip",
+      "short_name": "Paradip",
+      "state": "Odisha",
+      "coast": "east",
+      "year": "2024-25",
+      "overseas_total": 86694,
+      "coastal_total": 63714,
+      "total_traffic": 150408
+    },
+    {
+      "port": "deendayal",
+      "short_name": "Deendayal (Kandla)",
+      "state": "Gujarat",
+      "coast": "west",
+      "year": "2024-25",
+      "overseas_total": 134410,
+      "coastal_total": 15747,
+      "total_traffic": 150157
+    },
+    {
+      "port": "mumbai",
+      "short_name": "Mumbai",
+      "state": "Maharashtra",
+      "coast": "west",
+      "year": "2024-25",
+      "overseas_total": 46289,
+      "coastal_total": 22336,
+      "total_traffic": 68625
+    },
+    {
+      "port": "kolkata",
+      "short_name": "Kolkata / Haldia",
+      "state": "West Bengal",
+      "coast": "east",
+      "year": "2024-25",
+      "overseas_total": 58427,
+      "coastal_total": 5524,
+      "total_traffic": 63950
+    },
+    {
+      "port": "kamarajar",
+      "short_name": "Kamarajar (Ennore)",
+      "state": "Tamil Nadu",
+      "coast": "east",
+      "year": "2024-25",
+      "overseas_total": 28710,
+      "coastal_total": 19697,
+      "total_traffic": 48407
+    },
+    {
+      "port": "new-mangalore",
+      "short_name": "New Mangalore",
+      "state": "Karnataka",
+      "coast": "west",
+      "year": "2024-25",
+      "overseas_total": 37276,
+      "coastal_total": 8738,
+      "total_traffic": 46014
+    },
+    {
+      "port": "voc",
+      "short_name": "V.O.C (Tuticorin)",
+      "state": "Tamil Nadu",
+      "coast": "east",
+      "year": "2024-25",
+      "overseas_total": 29740,
+      "coastal_total": 11984,
+      "total_traffic": 41724
+    },
+    {
+      "port": "cochin",
+      "short_name": "Cochin (Kochi)",
+      "state": "Kerala",
+      "coast": "west",
+      "year": "2024-25",
+      "overseas_total": 25200,
+      "coastal_total": 12546,
+      "total_traffic": 37746
+    },
+    {
+      "port": "mormugao",
+      "short_name": "Mormugao",
+      "state": "Goa",
+      "coast": "west",
+      "year": "2024-25",
+      "overseas_total": 13731,
+      "coastal_total": 4395,
+      "total_traffic": 18126
+    }
+  ],
+  "paradipSeries": [
+    {
+      "year": "2005-06",
+      "total": 33109,
+      "overseas": 23051,
+      "coastal": 10058
+    },
+    {
+      "year": "2006-07",
+      "total": 38517,
+      "overseas": 26777,
+      "coastal": 11740
+    },
+    {
+      "year": "2007-08",
+      "total": 42437,
+      "overseas": 29896,
+      "coastal": 12541
+    },
+    {
+      "year": "2008-09",
+      "total": 46412,
+      "overseas": 33663,
+      "coastal": 12749
+    },
+    {
+      "year": "2009-10",
+      "total": 57011,
+      "overseas": 44715,
+      "coastal": 12296
+    },
+    {
+      "year": "2010-11",
+      "total": 55530,
+      "overseas": 44144,
+      "coastal": 11386
+    },
+    {
+      "year": "2011-12",
+      "total": 54254,
+      "overseas": 41297,
+      "coastal": 12957
+    },
+    {
+      "year": "2012-13",
+      "total": 56552,
+      "overseas": 38946,
+      "coastal": 17606
+    },
+    {
+      "year": "2013-14",
+      "total": 68003,
+      "overseas": 45855,
+      "coastal": 22148
+    },
+    {
+      "year": "2014-15",
+      "total": 71011,
+      "overseas": 46081,
+      "coastal": 24930
+    },
+    {
+      "year": "2015-16",
+      "total": 76397,
+      "overseas": 47453,
+      "coastal": 28944
+    },
+    {
+      "year": "2016-17",
+      "total": 88959,
+      "overseas": 63465,
+      "coastal": 25494
+    },
+    {
+      "year": "2017-18",
+      "total": 102028,
+      "overseas": 70453,
+      "coastal": 31575
+    },
+    {
+      "year": "2018-19",
+      "total": 109303,
+      "overseas": 71041,
+      "coastal": 38262
+    },
+    {
+      "year": "2019-20",
+      "total": 112689,
+      "overseas": 77280,
+      "coastal": 35409
+    },
+    {
+      "year": "2020-21",
+      "total": 114549,
+      "overseas": 83915,
+      "coastal": 30634
+    },
+    {
+      "year": "2021-22",
+      "total": 116133,
+      "overseas": 73930,
+      "coastal": 42203
+    },
+    {
+      "year": "2022-23",
+      "total": 135361,
+      "overseas": 76938,
+      "coastal": 58423
+    },
+    {
+      "year": "2023-24",
+      "total": 145379,
+      "overseas": 86193,
+      "coastal": 59186
+    },
+    {
+      "year": "2024-25",
+      "total": 150408,
+      "overseas": 86694,
+      "coastal": 63714
+    }
+  ]
+}
