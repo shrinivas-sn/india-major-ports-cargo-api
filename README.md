@@ -28,7 +28,7 @@ Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-ber
 npm install
 npm test
 npm --prefix frontend install
-SITE_URL=http://localhost:3000 npm run verify
+SITE_URL=https://india-major-ports-cargo-api.vercel.app npm run verify
 ```
 
 To re-fetch official data:

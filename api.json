@@ -48,6 +48,19 @@
   ],
   "submission": {
     "terms": ["India ports", "cargo traffic", "MoPSW", "shipping", "maritime"],
-    "targets": []
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "row": {
+          "title": "India Major Ports Cargo",
+          "url": "https://india-major-ports-cargo-api.vercel.app/docs",
+          "description": "Cargo traffic, turnaround and workforce for India's 12 major ports from MoPSW",
+          "category": "Transportation",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
   }
 }
