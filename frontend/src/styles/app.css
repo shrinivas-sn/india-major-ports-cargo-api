@@ -411,3 +411,5 @@ code.unit-code { white-space: nowrap; overflow-wrap: normal; }
 .plain li { margin-bottom: 0.35rem; }
 .about-updated { margin-top: 1.25rem; padding-top: 0.8rem; border-top: 1px solid var(--rule); font-size: 0.875rem; }
 .about-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 0.85rem; }
+
+.related-apis { box-sizing: border-box; width: 100%; max-width: 1136px; margin-inline: auto; padding: 1rem 1rem 1.5rem; }
